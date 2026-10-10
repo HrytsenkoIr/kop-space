@@ -1,0 +1,10 @@
+body { margin: 0; font-family: sans-serif; }
+.dashboard { min-height: 100vh; padding: 20px; background: #f4f4f4; color: #222; }
+.dashboard.dark { background: #1e1e1e; color: #eee; }
+header { display: flex; justify-content: space-between; align-items: center; }
+.row { display: flex; gap: 16px; margin-top: 16px; }
+.card { flex: 1; padding: 16px; border-radius: 8px; background: #fff; color: #222; }
+.dark .card { background: #2d2d2d; color: #eee; }
+.down { color: red; }
+button { margin-right: 6px; cursor: pointer; }
+ul { padding-left: 18px; }
